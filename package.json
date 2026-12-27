@@ -1,6 +1,6 @@
 {
-  "name": "frontend-backend-diagnostic",
-  "version": "1.1.0",
+  "name": "@adamblansett/frontend-backend-diagnostic",
+  "version": "1.2.0",
   "description": "Diagnose frontend/backend integration failures, including incorrect API URLs, CORS, authentication, and backend health.",
   "type": "module",
   "main": "./dist/index.js",
@@ -10,6 +10,9 @@
     "README.md",
     "LICENSE"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "bin": {
     "fbd": "./dist/cli/index.js"
   },
@@ -19,11 +22,16 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "diagnostic": "tsx src/cli/index.ts",
-    "fbd": "tsx src/cli/index.ts"
+    "fbd": "tsx src/cli/index.ts",
+    "prepack": "npm run build"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/adamblansett/frontend-backend-diagnostic.git"
+  },
+  "homepage": "https://github.com/adamblansett/frontend-backend-diagnostic#readme",
+  "bugs": {
+    "url": "https://github.com/adamblansett/frontend-backend-diagnostic/issues"
   },
   "keywords": [
     "frontend",

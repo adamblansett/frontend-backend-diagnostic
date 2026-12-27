@@ -73,7 +73,7 @@ async function main(): Promise<void> {
   }
 
   if (command === '--version' || args.includes('-v')) {
-    console.log('frontend-backend-diagnostic v1.1.0');
+    console.log('frontend-backend-diagnostic v1.2.0');
     process.exit(0);
   }
 
