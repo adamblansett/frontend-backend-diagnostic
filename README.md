@@ -2,6 +2,9 @@
 
 A production-quality, extensible diagnostic and safe-repair CLI tool that detects, isolates, traces, and resolves integration failures between frontend web applications and backend API services.
 
+> **Important Diagnostic Tool Disclaimer (No Production Warranty):**
+> `frontend-backend-diagnostic` is an automated integration diagnostic utility provided **"as is"**, without warranty of any kind, under the MIT License. Diagnostic outputs do not guarantee security or complete root-cause coverage; validate configuration changes (including CORS and auth) in staging before production deployment.
+
 ---
 
 ## 1. Project Purpose & Principles
